@@ -1,0 +1,53 @@
+> 环境：centOS,某芸
+## 1.安装pip
+
+> 由于安装的是python 版本的 shadowsocks，所以首先安装pip
+```
+$ curl "https://bootstrap.pypa.io/get-pip.py" -o "get-pip.py"
+
+$ python get-pip.py
+```
+## 2.安装shadowsocks
+```
+$ pip install --upgrade pip
+$ pip install shadowsocks
+```
+## 3.创建配置文件
+```
+$ vim /etc/shadowsocks.json
+```
+配置文件内容：把自己需要的修改以下就可以了，基本就是端口密码什么的
+```
+{
+
+"local_address":"127.0.0.1",
+
+"local_port":1080,
+
+"port_password":{
+
+"8381":"pc9527", 
+
+"8382":"pc9527",
+
+"8380":"pc9527"
+
+},
+
+"timeput":300,
+
+"method":"aes-256-cfb",
+
+"fast_open":false
+
+}
+```
+## 启动
+```
+$ sudo ssserver -c /etc/shadowsocks/shadowsocks.json -d start
+```
+## 停止
+```
+$ ssserver -c /etc/shadowsocks/shadowsocks.json -d stop
+```
+参考链接：https://www.jianshu.com/p/e990897aeaec
