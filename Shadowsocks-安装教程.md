@@ -14,7 +14,9 @@ $ pip install shadowsocks
 ```
 ## 3.创建配置文件
 ```
-$ vim /etc/shadowsocks.json
+$ sudo mkdir /etc/shadowsocks
+
+$ sudo vi /etc/shadowsocks/shadowsocks.json
 ```
 配置文件内容：把自己需要的修改以下就可以了，基本就是端口密码什么的
 ```
