@@ -41,3 +41,4 @@ $ sudo ssserver -c /etc/shadowsocks/shadowsocks.json -d start
 $ ssserver -c /etc/shadowsocks/shadowsocks.json -d stop
 ```
 参考链接：https://www.jianshu.com/p/e990897aeaec
+VPS+shadowsocks-libev搭建科学上网方式 https://www.dazhuanlan.com/2019/10/18/5da9862aa5782/
